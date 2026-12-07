@@ -86,7 +86,7 @@ export const STATS = [
   },
   {
     label: "Projects Shipped",
-    value: 6,
+    value: 7,
     suffix: "+",
     description: "Full-stack platforms & web apps",
   },

@@ -80,7 +80,7 @@ export default function Hero() {
               <div className="flex items-center gap-1.5">
                 <Rocket className="w-3.5 h-3.5 text-slate-teal flex-shrink-0" />
                 <span className="text-xs sm:text-[13px] font-semibold text-obsidian tracking-tight whitespace-nowrap">
-                  6+ Production Apps
+                  7+ Production Apps
                 </span>
               </div>
 
